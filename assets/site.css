@@ -11,8 +11,10 @@
 }
 
 html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 5rem;
+  /* Equal to the fixed header's height, so an anchor lands just under it.
+     Smooth scrolling is done in site.js for same-page links only, so arriving
+     from another page jumps straight to the place instead of gliding there. */
+  scroll-padding-top: 4.25rem;
 }
 
 body {
@@ -115,9 +117,23 @@ header.b-shell > a {
   white-space: nowrap;
 }
 
-.theme-b nav a[aria-current="page"] {
+.theme-b nav a {
+  transition: color 120ms ease, text-decoration-color 120ms ease;
+}
+
+.theme-b nav a[aria-current="page"],
+.theme-b nav a[aria-current="location"] {
   color: var(--b-text);
-  box-shadow: inset 0 -1px var(--b-accent);
+  text-decoration: underline;
+  text-decoration-color: var(--b-accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.42em;
+}
+
+/* While a section such as Publications is in view, only its link is marked */
+.theme-b nav.has-location a[aria-current="page"] {
+  color: inherit;
+  text-decoration-color: transparent;
 }
 
 .theme-b nav a:hover,
@@ -205,12 +221,8 @@ summary:focus-visible {
   align-items: start;
   gap: clamp(1.5rem, 5vw, 4rem);
   padding: clamp(2rem, 5vw, 3.2rem) 0 clamp(2.2rem, 5vw, 3.8rem);
-  scroll-margin-top: 5rem;
 }
 
-main.b-shell {
-  view-transition-name: site-main;
-}
 
 .back-link {
   width: fit-content;
@@ -230,25 +242,28 @@ main.b-shell {
   navigation: auto;
 }
 
-::view-transition-old(site-main) {
-  animation: 130ms ease-in both site-page-out;
+/* A plain fade between pages. The header keeps its place and does not animate. */
+::view-transition-group(site-header) {
+  animation: none;
 }
 
-::view-transition-new(site-main) {
-  animation: 210ms 35ms ease-out both site-page-in;
+::view-transition-old(root) {
+  animation: 120ms ease-in both site-page-out;
+}
+
+::view-transition-new(root) {
+  animation: 180ms 30ms ease-out both site-page-in;
 }
 
 @keyframes site-page-out {
   to {
     opacity: 0;
-    transform: translateY(-0.2rem);
   }
 }
 
 @keyframes site-page-in {
   from {
     opacity: 0;
-    transform: translateY(0.3rem);
   }
 }
 
@@ -427,7 +442,8 @@ main.b-shell {
 
 .hero-figure,
 .section-photo,
-.work-photo {
+.work-photo,
+.work-video {
   margin: 0;
 }
 
@@ -442,7 +458,8 @@ main.b-shell {
 
 .hero-figure figcaption,
 .section-photo figcaption,
-.work-photo figcaption {
+.work-photo figcaption,
+.work-video figcaption {
   margin-top: 0.4rem;
   color: var(--b-muted);
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -462,10 +479,7 @@ main.b-shell {
   max-width: none;
 }
 
-/* The play link sits under the video, level with the photo caption opposite */
 .work-video {
-  display: grid;
-  gap: 0.4rem;
   min-width: 0;
 }
 
@@ -537,11 +551,6 @@ main.b-shell {
 .b-section {
   padding: clamp(2.35rem, 5vw, 4.25rem) 0;
   border-top: 1px solid var(--b-line);
-  scroll-margin-top: 5rem;
-}
-
-#main {
-  scroll-margin-top: 5rem;
 }
 
 .b-section-title {
@@ -695,6 +704,10 @@ main.b-shell {
 
 .selected-work-main .work-game {
   margin-top: 0.85rem;
+}
+
+.selected-work-main .work-game a {
+  white-space: nowrap;
 }
 
 .selected-work-main video {
@@ -914,7 +927,7 @@ main.b-shell {
 
 @media (max-width: 820px) {
   html {
-    scroll-padding-top: 8.25rem;
+    scroll-padding-top: 7.5rem;
   }
 
   .theme-b {
@@ -972,11 +985,6 @@ main.b-shell {
 
   .b-section {
     padding: 2rem 0;
-    scroll-margin-top: 9rem;
-  }
-
-  #main {
-    scroll-margin-top: 9rem;
   }
 
   .question-list li,
@@ -1029,8 +1037,8 @@ main.b-shell {
     transition: none;
   }
 
-  ::view-transition-old(site-main),
-  ::view-transition-new(site-main) {
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
     animation-duration: 1ms;
     animation-delay: 0ms;
   }
