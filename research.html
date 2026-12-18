@@ -110,7 +110,7 @@
         <div class="intro-panel">
           <p class="b-status">Current research · 2025&ndash;2028</p>
           <h1 id="page-title">From Data to Decisions</h1>
-          <p class="b-hero-note">Which chemical risks in food deserve attention first? I am building a transparent tool that ranks them across European countries and population groups, and shows where the evidence runs out. Latvia is the first test case.</p>
+          <p class="b-hero-note">Which chemical risks in food deserve attention first? Our working prototype compares chemical risks across countries and population groups and shows where evidence is missing. Latvia is the first test case. We are testing how reliably the tool identifies priorities for monitoring.</p>
           <div class="hero-actions">
             <a class="hero-action hero-action-primary" href="#how">How it works</a>
             <a class="hero-action" href="#status">Where it stands</a>
@@ -193,7 +193,7 @@
             <div class="flow-node">
               <span class="flow-chip flow-done">Built</span>
               <h3>Gap map</h3>
-              <p>Every value, food match or measurement missing from the linked data is recorded and published with the ranking.</p>
+              <p>The tool flags missing toxicological values, unmatched foods and gaps in monitoring data.</p>
             </div>
           </div>
           <div class="flow-arrow" aria-hidden="true"></div>
@@ -207,10 +207,10 @@
             <div class="flow-node">
               <span class="flow-chip flow-planned">Planned</span>
               <h3>Public dashboard</h3>
-              <p>Method, gap map and coverage first. Results for named substances after the EFSA check.</p>
+              <p>We plan to publish the methods, data coverage and gap map first. Individual rankings require further review.</p>
             </div>
           </div>
-          <figcaption id="flow-caption">Status at the end of October 2026. Built means implemented and running, not yet validated. The check against EFSA&rsquo;s published exposure estimates is in progress.</figcaption>
+          <figcaption id="flow-caption">“Built” means the component runs in the research prototype. We are comparing exposure estimates with published EFSA assessments. This comparison alone cannot establish whether the ranking is reliable.</figcaption>
         </figure>
       </section>
 
@@ -228,7 +228,7 @@
           <article>
             <p class="section-eyebrow">Gaps</p>
             <h3>What if a substance has no toxicological value?</h3>
-            <p>It is counted and mapped as a gap, and the gap map is published with the ranking. EFSA's values come first. Anything weaker is labelled.</p>
+            <p>We flag the gap instead of assigning a rank. We prioritise EFSA values and identify the source when we use an alternative.</p>
           </article>
           <article>
             <p class="section-eyebrow">Exposure</p>
@@ -237,8 +237,8 @@
           </article>
           <article>
             <p class="section-eyebrow">Trust</p>
-            <h3>Why trust the ranking?</h3>
-            <p>The main method choices are switches with documented defaults, each explained where its number appears. Named results wait for a check against EFSA's published exposure estimates and a signed statement on what remains uncertain.</p>
+            <h3>What must we check before publishing a ranking?</h3>
+            <p>For each substance, we verify exposure against published EFSA estimates, review the method and test how sensitive the ranking is to assumptions such as how we treat results below reporting limits. A reviewer must sign off on the documented uncertainties before release.</p>
           </article>
         </div>
       </section>
@@ -269,7 +269,7 @@
             <span class="output-year">Check</span>
             <div class="output-main">
               <strong>Test against EFSA's published exposure estimates</strong>
-              <span class="output-venue">Checks the exposure calculation. A named result goes public only after its substance passes and a person signs off the remaining uncertainty.</span>
+              <span class="output-venue">We compare estimates for the same substance and population group and investigate discrepancies in the exposure calculation.</span>
             </div>
             <span class="output-label">In progress</span>
           </li>
@@ -293,7 +293,7 @@
             <span class="output-year">Release</span>
             <div class="output-main">
               <strong>Public dashboard, open-source release and a paper on the tool</strong>
-              <span class="output-venue">After the EFSA check and testing with users</span>
+              <span class="output-venue">We plan to release the tool after user testing. Rankings for individual substances require a separate scientific review.</span>
             </div>
             <span class="output-label">Planned</span>
           </li>
