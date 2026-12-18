@@ -134,7 +134,10 @@
           <p class="b-status">Chemical food safety · Evidence to decision</p>
           <h1 id="name">Jānis Ruško</h1>
           <div class="hero-row">
-            <img class="hero-portrait" src="/assets/photos/janis-rusko-portrait.jpg" width="640" height="640" alt="Portrait of Jānis Ruško">
+            <img class="hero-portrait" fetchpriority="high"
+                 srcset="/assets/photos/janis-rusko-portrait-192.webp 192w, /assets/photos/janis-rusko-portrait-384.webp 384w, /assets/photos/janis-rusko-portrait.jpg 640w"
+                 sizes="(max-width: 640px) clamp(6rem, 28vw, 8rem), clamp(7.5rem, 14vw, 11rem)"
+                 src="/assets/photos/janis-rusko-portrait.jpg" width="640" height="640" alt="Portrait of Jānis Ruško">
             <div class="hero-copy">
               <p class="b-hero-note">I am a chemical risk assessor at BIOR in Riga. I build methods and tools that show where the priorities in chemical food safety lie, what evidence they rest on, and where the evidence is missing.</p>
               <div class="hero-actions">
@@ -184,13 +187,15 @@
               <p class="work-game">I also made a game as part of the project! <a href="https://riskuspele.bior.lv/">Play it at riskuspele.bior.lv</a></p>
               <div class="work-media">
                 <figure class="work-video">
-                  <video controls preload="metadata" playsinline width="1920" height="1080" poster="/assets/riskuspele-video-poster.jpg" aria-label="Video: You are the risk assessor, a food safety game">
+                  <video controls preload="none" loading="lazy" playsinline width="1920" height="1080" poster="/assets/riskuspele-video-poster-864.webp" aria-label="Video: You are the risk assessor, a food safety game">
                     <source src="/assets/riskuspele-video-en.mp4" type="video/mp4">
                   </video>
                   <figcaption>Trailer, 46 seconds. English version.</figcaption>
                 </figure>
                 <figure class="work-photo">
-                  <img src="/assets/photos/science-stand-mersrags-2026.jpg" width="1200" height="675" loading="lazy" alt="Jānis Ruško at the Latvian Council of Science stand in a festival tent in Mērsrags">
+                  <img srcset="/assets/photos/science-stand-mersrags-2026-432.webp 432w, /assets/photos/science-stand-mersrags-2026-864.webp 864w, /assets/photos/science-stand-mersrags-2026.jpg 1200w"
+                       sizes="auto, (max-width: 640px) 95vw, min(48vw, 26.625rem)"
+                       src="/assets/photos/science-stand-mersrags-2026.jpg" width="1200" height="675" loading="lazy" alt="Jānis Ruško at the Latvian Council of Science stand in a festival tent in Mērsrags">
                   <figcaption>At the Science Bubble stand, Mērsrags, August 2026. Still from a Latvian Council of Science video.</figcaption>
                 </figure>
               </div>
