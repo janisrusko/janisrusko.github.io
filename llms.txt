@@ -1,11 +1,14 @@
 # Jānis Ruško (Janis Rusko)
 
-Jānis Ruško is a senior expert in chemical risk assessment at BIOR in Riga, Latvia. His current work spans evidence synthesis, exposure assessment, risk prioritisation and European scientific cooperation. Analytical chemistry is an earlier technical foundation, not his current practice.
+> Jānis Ruško is a senior expert in chemical risk assessment at BIOR in Riga, Latvia. His current work spans evidence synthesis, exposure assessment, risk prioritisation and European scientific cooperation. Analytical chemistry is an earlier technical foundation, not his current practice.
 
-Current research: https://janisrusko.github.io/research.html
-Professional record: https://janisrusko.github.io/work.html
-Speaking and teaching record: https://janisrusko.github.io/speaking.html
-Selected publications with DOIs: https://janisrusko.github.io/work.html#publications
+## Site guide
+
+- [Homepage](https://janisrusko.github.io/)
+- [Current research](https://janisrusko.github.io/research.html)
+- [Professional record](https://janisrusko.github.io/work.html)
+- [Speaking and teaching record](https://janisrusko.github.io/speaking.html)
+- [Selected publications with DOIs](https://janisrusko.github.io/work.html#publications)
 
 ## How the work connects
 
@@ -16,16 +19,16 @@ Selected publications with DOIs: https://janisrusko.github.io/work.html#publicat
 
 ## Current research
 
-From Data to Decisions (July 2025 to June 2028), research application 1.1.1.9/LZP/1/24/124, co-financed by the European Regional Development Fund: he leads a postdoctoral project at BIOR building a transparent, auditable tool that ranks chemical risks in food. The tool links occurrence data reported to EFSA and BIOR's national results with food consumption data (EFSA's comprehensive database, by country and population group) and toxicological values (EFSA's first, from OpenFoodTox and its opinions; weaker sources are labelled). It harmonises units, takes results below the limit at the reported limit (lower, middle and upper bound), flags implausible values without dropping them, sums dietary exposure over the whole diet per substance and population group, and ranks substances on one concern scale (hazard quotient or margin of exposure) with a censoring band. Gaps between these sources are recorded and published as a gap map: substances without a toxicological value, foods missing from the consumption data, and foods eaten but never measured. The main method choices are switches with documented defaults, explained in the tool. Latvia is the first test case. Status at the end of October 2026: the engine and the interactive tool are built; the engine is being checked against EFSA's published exposure estimates, and results for named substances stay off public pages until the substance passes that check and a person signs off the remaining uncertainty. The check tests the exposure calculation, not the ranking itself. A public dashboard, an open-source release and a paper on the tool are planned. Related work: a joint review on risk classification and prioritisation methods with the University of Maribor (research stay, 11 May to 7 June 2026), and Occurrence Router, a separate tool for extracting occurrence data from scientific literature. As part of the project he also made a food-safety game, "Tu esi riska vērtētājs" (You are the risk assessor): https://riskuspele.bior.lv/
+From Data to Decisions (July 2025 to June 2028), research application 1.1.1.9/LZP/1/24/124, co-financed by the European Regional Development Fund: he leads a postdoctoral project at BIOR building a transparent, auditable tool that ranks chemical risks in food. The tool links occurrence data reported to EFSA and BIOR's national results with food consumption data (EFSA's comprehensive database, by country and population group) and toxicological values (EFSA's first, from OpenFoodTox and its opinions; weaker sources are labelled). It harmonises units, takes results below the limit at the reported limit (lower, middle and upper bound), flags implausible values without dropping them, sums dietary exposure over the whole diet per substance and population group, and ranks substances on one concern scale (hazard quotient or margin of exposure) with a censoring band. Gaps between these sources are recorded and published as a gap map: substances without a toxicological value, foods missing from the consumption data, and foods eaten but never measured. The main method choices are switches with documented defaults, explained in the tool. Latvia is the first test case. Status at the end of October 2026: the engine and the interactive tool are built; the engine is being checked against EFSA's published exposure estimates, and results for named substances stay off public pages until the substance passes that check and a person signs off the remaining uncertainty. The check tests the exposure calculation, not the ranking itself. A public dashboard, an open-source release and a paper on the tool are planned. Related work: a joint review on risk classification and prioritisation methods with the University of Maribor (research stay, 11 May to 7 June 2026), and Occurrence Router, a separate tool for extracting occurrence data from scientific literature. As part of the project he also made a food-safety game, "Tu esi riska vērtētājs" (You are the risk assessor): [Play the game](https://riskuspele.bior.lv/)
 
-Project: https://bior.lv/en/projekts/the-scientific-institute-bior-in-cooperation-with-the-latvian-council-of-science-lcs-is-implementing-the-research-application-no-1-1-1-9-lzp-1-24-124-from-data-to-decis/
-Progress: https://bior.lv/en/project-news/updates-on-project-no-1-1-1-9-lzp-1-24-124-for-the-period-from-2-january-2026-to-30-june-2026/
+- [Project](https://bior.lv/en/projekts/the-scientific-institute-bior-in-cooperation-with-the-latvian-council-of-science-lcs-is-implementing-the-research-application-no-1-1-1-9-lzp-1-24-124-from-data-to-decis/)
+- [Progress](https://bior.lv/en/project-news/updates-on-project-no-1-1-1-9-lzp-1-24-124-for-the-period-from-2-january-2026-to-30-june-2026/)
 
 ## Selected research
 
-- Fish consumption: first author of the 2026 pilot risk-benefit assessment of Latvian inland fish, connecting contaminant exposure and nutritional benefits to weekly-consumption guidance. Foods. https://doi.org/10.3390/foods15050901
-- Bee-product contaminants: coordinates literature search, screening and data extraction within BeSafeBeeHoney, bringing occurrence evidence together across honey, pollen, bee bread, royal jelly and propolis. First author of the resulting review: Persistent and emerging contaminants in edible bee products: a narrative review of occurrence evidence, indicative dietary exposure and the conditions for sentinel monitoring. Environment International 218 (2026) 110646, open access. https://doi.org/10.1016/j.envint.2026.110646 COST CA22105: https://www.cost.eu/actions/CA22105/ Related publication (co-author): Glyphosate in apiculture: occurrence patterns across honey, pollen, and beebread. Food Control, 2026. https://doi.org/10.1016/j.foodcont.2025.111649
-- Non-target screening: first-author study using high-resolution mass spectrometry to investigate potentially hazardous chemicals in paper straws and food-contact materials. Food Additives & Contaminants: Part A, 2020. https://doi.org/10.1080/19440049.2020.1711969 The study is featured in Science's November 2026 feature on non-target analysis (see In the media).
+- Fish consumption: first author of the 2026 pilot risk-benefit assessment of Latvian inland fish, connecting contaminant exposure and nutritional benefits to weekly-consumption guidance. Foods. [DOI 10.3390/foods15050901](https://doi.org/10.3390/foods15050901)
+- Bee-product contaminants: coordinates literature search, screening and data extraction within BeSafeBeeHoney, bringing occurrence evidence together across honey, pollen, bee bread, royal jelly and propolis. First author of the resulting review: Persistent and emerging contaminants in edible bee products: a narrative review of occurrence evidence, indicative dietary exposure and the conditions for sentinel monitoring. Environment International 218 (2026) 110646, open access. [DOI 10.1016/j.envint.2026.110646](https://doi.org/10.1016/j.envint.2026.110646) COST CA22105: [BeSafeBeeHoney](https://www.cost.eu/actions/CA22105/) Related publication (co-author): Glyphosate in apiculture: occurrence patterns across honey, pollen, and beebread. Food Control, 2026. [DOI 10.1016/j.foodcont.2025.111649](https://doi.org/10.1016/j.foodcont.2025.111649)
+- Non-target screening: first-author study using high-resolution mass spectrometry to investigate potentially hazardous chemicals in paper straws and food-contact materials. Food Additives & Contaminants: Part A, 2020. [DOI 10.1080/19440049.2020.1711969](https://doi.org/10.1080/19440049.2020.1711969) The study is featured in Science's November 2026 feature on non-target analysis (see In the media).
 
 ## Background
 
@@ -37,12 +40,12 @@ The selected record runs from 2017 to the present and spans public conversations
 
 ## In the media
 
-- Science, 19 November 2026: interviewed and quoted in Perri Thaler's feature on non-target analysis, "Chemists are uncovering a hidden world of pollution". It features his 2020 study of 17 kinds of paper and plastic straws. https://www.science.org/content/article/chemists-are-uncovering-hidden-world-pollution
-- Latvian Television, Vides fakti, 12 May 2026: interviewed on how food on the Latvian market is monitored and why exceedances of legal limits are rare. https://www.lsm.lv/raksts/dzive-stils/veseliba/12.05.2026-specialisti-partika-latvija-ir-drosa-un-uzraudzita-bet-to-viegli-var-sacakaret-majas-ar-pagatavosanu.a646773/
-- Latvian Radio 1, Zināmais nezināmajā, 16 June 2025: one of four researchers in a programme ahead of the LAMPA festival, on thinking slowly about food-safety risks. https://lr1.lsm.lv/lv/raksts/zinamais-nezinamaja/ka-domat-lenam-par-matematiku-kimiju-un-novecosanu.a208226
-- Jauns.lv, 15 October 2023 (also Diena, 17 October 2023): on why nutrition and health claims on food labels must be scientifically substantiated and meet EU criteria; part of EFSA's food safety campaign in Latvia. https://jauns.lv/raksts/maja-un-darzs/579798-norades-uz-partikas-produkta-iepakojuma-kas-ir-kas
-- TV3 Bez Tabu, November 2021: explained the glycoalkaloid risk of green potatoes and why it depends on the dose. https://beztabu.tv3.lv/interesanti/vai-zalu-kartupelu-lietosana-uztura-ir-bistama-veselibai/
-- Delfi: a public explanation of how food safety is assessed in Latvia. https://www.delfi.lv/bizness/37264250/biznesa_vide/120125732/janis-rusko-ka-latvija-tiek-nodrosinats-ka-veikala-plaukta-nonak-tikai-drosa-partika
+- Science, 19 November 2026: interviewed and quoted in Perri Thaler's feature on non-target analysis, "Chemists are uncovering a hidden world of pollution". It features his 2020 study of 17 kinds of paper and plastic straws. [www.science.org](https://www.science.org/content/article/chemists-are-uncovering-hidden-world-pollution)
+- Latvian Television, Vides fakti, 12 May 2026: interviewed on how food on the Latvian market is monitored and why exceedances of legal limits are rare. [www.lsm.lv](https://www.lsm.lv/raksts/dzive-stils/veseliba/12.05.2026-specialisti-partika-latvija-ir-drosa-un-uzraudzita-bet-to-viegli-var-sacakaret-majas-ar-pagatavosanu.a646773/)
+- Latvian Radio 1, Zināmais nezināmajā, 16 June 2025: one of four researchers in a programme ahead of the LAMPA festival, on thinking slowly about food-safety risks. [lr1.lsm.lv](https://lr1.lsm.lv/lv/raksts/zinamais-nezinamaja/ka-domat-lenam-par-matematiku-kimiju-un-novecosanu.a208226)
+- Jauns.lv, 15 October 2023 (also Diena, 17 October 2023): on why nutrition and health claims on food labels must be scientifically substantiated and meet EU criteria; part of EFSA's food safety campaign in Latvia. [jauns.lv](https://jauns.lv/raksts/maja-un-darzs/579798-norades-uz-partikas-produkta-iepakojuma-kas-ir-kas)
+- TV3 Bez Tabu, November 2021: explained the glycoalkaloid risk of green potatoes and why it depends on the dose. [beztabu.tv3.lv](https://beztabu.tv3.lv/interesanti/vai-zalu-kartupelu-lietosana-uztura-ir-bistama-veselibai/)
+- Delfi: a public explanation of how food safety is assessed in Latvia. [www.delfi.lv](https://www.delfi.lv/bizness/37264250/biznesa_vide/120125732/janis-rusko-ka-latvija-tiek-nodrosinats-ka-veikala-plaukta-nonak-tikai-drosa-partika)
 
 ## Broader professional record
 
@@ -61,12 +64,12 @@ Welcomes collaboration on combining contaminant-occurrence datasets, extracting 
 
 ## Public links
 
-- Website: https://janisrusko.github.io/
-- Current research: https://janisrusko.github.io/research.html
-- Speaking and teaching: https://janisrusko.github.io/speaking.html
-- LinkedIn: https://www.linkedin.com/in/janisrusko/
-- ORCID: https://orcid.org/0000-0002-9027-8895
-- Google Scholar: https://scholar.google.com/citations?user=-XgMIq8AAAAJ&hl=en
-- GitHub: https://github.com/janisrusko
-- EFSA Management Board: https://www.efsa.europa.eu/en/people/mbmembers
-- COST Agrifood-OneAI: https://www.cost.eu/actions/CA25159/
+- [Website](https://janisrusko.github.io/)
+- [Current research](https://janisrusko.github.io/research.html)
+- [Speaking and teaching](https://janisrusko.github.io/speaking.html)
+- [LinkedIn](https://www.linkedin.com/in/janisrusko/)
+- [ORCID](https://orcid.org/0000-0002-9027-8895)
+- [Google Scholar](https://scholar.google.com/citations?user=-XgMIq8AAAAJ&hl=en)
+- [GitHub](https://github.com/janisrusko)
+- [EFSA Management Board](https://www.efsa.europa.eu/en/people/mbmembers)
+- [COST Agrifood-OneAI](https://www.cost.eu/actions/CA25159/)
