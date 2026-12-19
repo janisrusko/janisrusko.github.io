@@ -1805,3 +1805,26 @@ summary:focus-visible {
   }
 }
 
+
+/* Homepage archive and compact links */
+.record-fold {
+  margin-top: 1rem;
+  border-top: 1px solid var(--b-line);
+}
+.record-fold summary {
+  padding: 0.85rem 0;
+  cursor: pointer;
+  font-weight: 600;
+}
+.record-fold summary::marker,
+.record-fold summary:hover,
+.record-links a:hover {
+  color: var(--b-accent);
+}
+.record-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.5rem;
+  line-height: 1.6;
+  text-underline-offset: 0.2em;
+}

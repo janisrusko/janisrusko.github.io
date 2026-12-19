@@ -1,4 +1,13 @@
 (function () {
+  document.querySelectorAll(".record-fold video").forEach(function (video) {
+    var panel = video.closest("details");
+    if (panel) {
+      panel.addEventListener("toggle", function () {
+        if (!panel.open) video.pause();
+      });
+    }
+  });
+
   var root = document.documentElement;
   var button = document.querySelector(".theme-toggle");
   var label = document.querySelector(".toggle-label");

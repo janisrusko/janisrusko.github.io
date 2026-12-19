@@ -110,7 +110,7 @@
         <div class="intro-panel">
           <p class="b-status">Current research · 2025&ndash;2028</p>
           <h1 id="page-title">From Data to Decisions</h1>
-          <p class="b-hero-note">Which chemical risks in food deserve attention first? Our working prototype compares chemical risks across countries and population groups and shows where evidence is missing. Latvia is the first test case. We are testing how reliably the tool identifies priorities for monitoring.</p>
+          <p class="b-hero-note">Which chemical risks should we investigate first? Our prototype compares exposure across countries and population groups. We’re testing its reliability in Latvia.</p>
           <div class="hero-actions">
             <a class="hero-action hero-action-primary" href="#how">How it works</a>
             <a class="hero-action" href="#status">Where it stands</a>
@@ -174,7 +174,7 @@
             <div class="flow-node">
               <span class="flow-chip flow-done">Built</span>
               <h3>Harmonised occurrence</h3>
-              <p>One unit system. Censored results set from the limit they were reported against. Implausible values flagged, never dropped.</p>
+              <p>We standardise units and flag implausible values for review.</p>
             </div>
             <div class="flow-node">
               <span class="flow-chip flow-done">Built</span>
@@ -188,7 +188,7 @@
             <div class="flow-node flow-node-key">
               <span class="flow-chip flow-done">Built</span>
               <h3>Concern ranking</h3>
-              <p>Exposure set against health-based values or margins of exposure on one scale, with a censoring band.</p>
+              <p>We use hazard quotients or margins of exposure and test how results below reporting limits affect each rank.</p>
             </div>
             <div class="flow-node">
               <span class="flow-chip flow-done">Built</span>
@@ -202,7 +202,7 @@
             <div class="flow-node">
               <span class="flow-chip flow-done">Built</span>
               <h3>Interactive tool</h3>
-              <p>Headline priorities for risk managers, every switch for assessors, plain explanations for everyone else.</p>
+              <p>Compare population groups, change assumptions and trace results back to the data.</p>
             </div>
             <div class="flow-node">
               <span class="flow-chip flow-planned">Planned</span>
@@ -221,24 +221,24 @@
         </div>
         <div class="profile-grid">
           <article>
-            <p class="section-eyebrow">Comparability</p>
-            <h3>Can results from different sources be compared?</h3>
-            <p>Only after units, foods and substances are harmonised. Results below the limit are run at zero, half and the full limit, so every rank carries a band.</p>
+            <p class="section-eyebrow">Illustrative example</p>
+            <h3>What does &lt;10 µg/kg mean?</h3>
+            <p>For a food reported below this limit, try 0, 5 and 10 µg/kg. At 100 g a day, that food contributes 0, 0.5 or 1 µg per day. Does the ranking change?</p>
           </article>
           <article>
             <p class="section-eyebrow">Gaps</p>
             <h3>What if a substance has no toxicological value?</h3>
-            <p>We flag the gap instead of assigning a rank. We prioritise EFSA values and identify the source when we use an alternative.</p>
+            <p>We flag the gap and leave the substance unranked.</p>
           </article>
           <article>
             <p class="section-eyebrow">Exposure</p>
             <h3>Does presence in food mean risk?</h3>
-            <p>No. Exposure adds up what each population group eats. A food eaten but never measured is a monitoring gap, not a safe food.</p>
+            <p>Exposure depends on concentration and consumption. An untested food leaves a gap in the estimate.</p>
           </article>
           <article>
             <p class="section-eyebrow">Trust</p>
-            <h3>What must we check before publishing a ranking?</h3>
-            <p>For each substance, we verify exposure against published EFSA estimates, review the method and test how sensitive the ranking is to assumptions such as how we treat results below reporting limits. A reviewer must sign off on the documented uncertainties before release.</p>
+            <h3>When can we publish?</h3>
+            <p>We check exposure against EFSA estimates, review methods and test sensitivity to assumptions. A reviewer must sign off on the documented uncertainties.</p>
           </article>
         </div>
       </section>
@@ -252,8 +252,8 @@
           <li>
             <span class="output-year">Engine</span>
             <div class="output-main">
-              <strong>From raw monitoring data to a ranked table</strong>
-              <span class="output-venue">Harmonisation, exposure and ranking run end to end on real data, with provenance for every run.</span>
+              <strong>Python exposure and ranking engine</strong>
+              <span class="output-venue">Each run records its inputs and assumptions so the calculation can be traced.</span>
             </div>
             <span class="output-label">Built</span>
           </li>
@@ -261,7 +261,7 @@
             <span class="output-year">Tool</span>
             <div class="output-main">
               <strong>Interactive risk-ranking tool</strong>
-              <span class="output-venue">Countries and population groups in EFSA's consumption data, on demand, each choice explained in place.</span>
+              <span class="output-venue">Compare food contributions and rerun scenarios for a country or population group.</span>
             </div>
             <span class="output-label">Built</span>
           </li>
@@ -309,7 +309,7 @@
           <article>
             <p class="section-eyebrow">Risk&ndash;benefit · 2026</p>
             <h3>Fish from Latvian lakes</h3>
-            <p>Contaminant exposure and nutritional benefit turned into safe weekly portions for fish from five lakes.</p>
+            <p>Our pilot compared weekly portions across seven species, accounting for both contaminants and nutrients.</p>
             <a href="https://doi.org/10.3390/foods15050901">First-author study · Foods</a>
           </article>
           <article>
@@ -334,7 +334,7 @@
           <a href="https://orcid.org/0000-0002-9027-8895">ORCID</a>
           <a href="https://scholar.google.com/citations?user=-XgMIq8AAAAJ&amp;hl=en">Google Scholar</a>
         </div>
-        <p class="site-meta">Last updated: December 12, 2026</p>
+        <p class="site-meta">Last updated: December 19, 2026</p>
       </footer>
     </main>
 
